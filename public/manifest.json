@@ -1,0 +1,21 @@
+{
+  "name": "Architect Ajay",
+  "short_name": "Arch Ajay",
+  "description": "Professional Architect specializing in 3D visualization, interior design, and architectural solutions",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F0F0F",
+  "theme_color": "#C77B4A",
+  "icons": [
+    {
+      "src": "/favicon.jpg",
+      "sizes": "32x32",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/apple-icon.jpg",
+      "sizes": "180x180",
+      "type": "image/jpeg"
+    }
+  ]
+}

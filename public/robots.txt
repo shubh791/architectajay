@@ -1,0 +1,9 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://architectajay.com/sitemap.xml
+
+# Block admin paths (if any)
+Disallow: /api/
